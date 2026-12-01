@@ -61,3 +61,14 @@ mail upload endpoint or mail-sending capability.
 Run the regression suite locally with:
 
     python -m unittest discover -s tests -v
+
+## Netlify deployment
+
+Netlify uses the static build command in `netlify.toml` instead of Docker or Nginx.
+It runs the regression suite and publishes only the generated `dist/` directory.
+The build copies tracked Markdown and PDF documents, generates directory indexes
+and rendered correspondence, and writes response headers for Markdown and safe
+attachment downloads. Raw EML files and repository configuration are excluded.
+To reproduce the Netlify build locally from the repository root:
+
+    python -m unittest discover -s tests -v && python tools/build-site.py
