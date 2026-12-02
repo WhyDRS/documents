@@ -14,7 +14,7 @@ class PublishTests(unittest.TestCase):
             subprocess.run(["git", "init", "-q", str(source)], check=True)
             (source / "Letters").mkdir()
             (source / "Letters" / "A & B.md").write_text("# example")
-            (source / "Manual.pdf").write_bytes(b"%PDF-1.4")
+            (source / "Manual.PDF").write_bytes(b"%PDF-1.4")
             (source / "Letter.eml").write_text(
                 "From: a@example.com\nTo: b@example.com\nSubject: Example\n\nHello\n"
             )
@@ -23,14 +23,15 @@ class PublishTests(unittest.TestCase):
             (source / ".hidden" / "private.md").write_text("not published")
             subprocess.run(["git", "-C", str(source), "add", "."], check=True)
             (source / "Untracked.md").write_text("not published")
-            (source / "dist").mkdir()
-            (source / "dist" / "old.html").write_text("stale")
+            (source / "public").mkdir()
+            (source / "public" / "old.html").write_text("stale")
             subprocess.run([sys.executable, str(SCRIPT)], cwd=source, check=True)
-            output = source / "dist"
-            self.assertEqual((output / "Manual.pdf").read_bytes(), b"%PDF-1.4")
+            output = source / "public"
+            self.assertEqual((output / "Manual.PDF").read_bytes(), b"%PDF-1.4")
             self.assertEqual((output / "Letters" / "A & B.md").read_text(), "# example")
             self.assertIn("A%20%26%20B.md", (output / "Letters" / "index.html").read_text())
             self.assertIn("Letters/", (output / "index.html").read_text())
+            self.assertIn("../", (output / "Letters" / "index.html").read_text())
             self.assertIn("letter/", (output / "index.html").read_text())
             self.assertIn("Hello", (output / "letter" / "index.html").read_text())
             self.assertTrue((output / "_mail" / "index.html").is_file())

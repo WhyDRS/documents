@@ -65,10 +65,12 @@ Run the regression suite locally with:
 ## Netlify deployment
 
 Netlify uses the static build command in `netlify.toml` instead of Docker or Nginx.
-It runs the regression suite and publishes only the generated `dist/` directory.
+It runs the regression suite and publishes only the generated `public/` directory.
 The build copies tracked Markdown and PDF documents, generates directory indexes
 and rendered correspondence, and writes response headers for Markdown and safe
 attachment downloads. Raw EML files and repository configuration are excluded.
+The existing `node scripts/build-site.mjs` entry point delegates to the same
+Python publisher, so both commands produce the same site.
 To reproduce the Netlify build locally from the repository root:
 
     python -m unittest discover -s tests -v && python tools/build-site.py

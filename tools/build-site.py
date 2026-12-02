@@ -14,8 +14,8 @@ from build_eml import build, chrome
 def build_site(source, destination):
     source = source.resolve()
     destination = destination.resolve()
-    if destination != source / "dist":
-        raise ValueError("The publish directory must be dist at the repository root")
+    if destination != source / "public":
+        raise ValueError("The publish directory must be public at the repository root")
     with TemporaryDirectory() as temporary:
         staging = Path(temporary) / "source"
         output = Path(temporary) / "site"
@@ -26,20 +26,22 @@ def build_site(source, destination):
             if not name:
                 continue
             relative = Path(name)
-            if any(part.startswith(".") for part in relative.parts) or relative.parts[0] == "dist":
+            if any(part.startswith(".") for part in relative.parts) or relative.parts[0] in {"dist", "public"}:
                 continue
             original = source / relative
             if not original.is_file() or original.is_symlink() or not original.resolve().is_relative_to(source):
                 continue
             if relative.suffix.lower() == ".eml":
                 target = staging / relative
-            elif relative.suffix in {".md", ".pdf"}:
+            elif relative.suffix.lower() in {".md", ".pdf"}:
                 target = output / relative
             else:
                 continue
             target.parent.mkdir(parents=True, exist_ok=True)
             copyfile(original, target)
 
+        if not any(path.is_file() for path in output.rglob("*")) and not any(path.is_file() for path in staging.rglob("*")):
+            raise ValueError("No documents found; refusing to publish an empty site")
         build(staging, output)
         directories = [output, *sorted(path for path in output.rglob("*") if path.is_dir())]
         for directory in directories:
@@ -50,7 +52,7 @@ def build_site(source, destination):
                 if child.is_dir():
                     href = quote(child.name, safe="") + "/"
                     label = child.name + "/"
-                elif child.suffix in {".md", ".pdf"}:
+                elif child.suffix.lower() in {".md", ".pdf"}:
                     href = quote(child.name, safe="")
                     label = child.name
                 else:
@@ -59,7 +61,8 @@ def build_site(source, destination):
             title = "Documents" if directory == output else directory.name
             (directory / "index.html").write_text(
                 chrome(title, f'<div class="heading"><h1>{escape(title)}</h1></div>'
-                       + '<p><a href="/">All documents</a></p>'
+                       + ('<p><a href="../">Parent directory</a> · <a href="/">All documents</a></p>'
+                          if directory != output else '')
                        + '<ul class="index">' + "".join(items) + '</ul>'),
                 encoding="utf-8",
             )
@@ -68,7 +71,7 @@ def build_site(source, destination):
         headers = ["/*", "  X-Content-Type-Options: nosniff", "  X-Frame-Options: SAMEORIGIN",
                    "/_mail/attachments/*", "  Content-Type: application/octet-stream",
                    "  Content-Disposition: attachment"]
-        for document in sorted(output.rglob("*.md")):
+        for document in sorted(path for path in output.rglob("*") if path.is_file() and path.suffix.lower() == ".md"):
             headers.extend(["/" + quote(document.relative_to(output).as_posix(), safe="/"),
                             "  Content-Type: text/plain; charset=utf-8"])
         (output / "_headers").write_text("\n".join(headers) + "\n", encoding="utf-8")
@@ -79,4 +82,4 @@ def build_site(source, destination):
 
 if __name__ == "__main__":
     root = Path.cwd()
-    build_site(root, root / "dist")
+    build_site(root, root / "public")

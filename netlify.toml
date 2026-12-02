@@ -1,7 +1,7 @@
 [build]
   base = "."
   command = "python -m unittest discover -s tests -v && python tools/build-site.py"
-  publish = "dist"
+  publish = "public"
 
 [build.environment]
   PYTHON_VERSION = "3.13"
