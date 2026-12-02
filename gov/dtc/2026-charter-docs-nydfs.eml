@@ -1,0 +1,178 @@
+Delivered-To: john@whydrs.org
+ARC-Seal: i=1; a=rsa-sha256; t=1793822596; cv=none;
+	d=zohomail.com; s=zohoarc;
+	b=jBHCuuyhtqoI/JPPR3U2KSmEusCxPa2BW4AZvkJ6ki71MnDhzTrLvhRNrhqZFUVrA9gMcKShcW22NtG1vD+sIljjjcjUruvoEuhp2bVqJLIf55+6TjQwkbHgz/CpLIcV8E0kl+IS7K7B5K3BvMkjIMWg1W49Zu1dDWd4cUg70xE=
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=zohomail.com; s=zohoarc;
+	t=1793822596; h=Content-Type:Content-Transfer-Encoding:Date:Date:From:From:MIME-Version:Message-ID:Subject:Subject:To:To:Message-Id:Reply-To:Cc;
+	bh=rWZLH1for0HtZCx3YhplTauhbc9XYig6aAHZoLq0NOE=;
+	b=N72B994SIzX/zf/6BjlYFRT8LwQX/344VaCPT3iYN7THFUb8qIhJ00TYkIib5yYYJZXmY5cxAWglY8XIBOkCrn4HTOdueRo+N03hm532sVDz3WGpYF0OoF1Cel6HA1WZgcTgtHm69C6EdET/IUUUndbV8O2bZbGwFv/ErbTvPx0=
+ARC-Authentication-Results: i=1; mx.zohomail.com;
+	dkim=pass;
+	spf=pass (zohomail.com: domain of em9851.govqa.us designates 168.245.107.68 as permitted sender)  smtp.mailfrom=bounces+8387778-0734-john=whydrs.org@em9851.govqa.us;
+	dmarc=pass header.from=<dfsny@govqa.us> (p=none dis=none)
+Return-Path: <bounces+8387778-0734-john=whydrs.org@em9851.govqa.us>
+Received: from o2.sgmail.govqa.us (o2.sgmail.govqa.us [168.245.107.68]) by mx.zohomail.com
+	with SMTPS id 1793822593814599.5398789771782; Wed, 4 Nov 2026 12:03:13 -0800 (PST)
+Received: by recvd-567c5c9644-whh6j with SMTP id recvd-567c5c9644-whh6j-1-6AEB8F80-B2
+	2026-11-04 20:03:12.644908223 +0000 UTC m=+3121362.675352503
+Received: from ODM4Nzc3OA (unknown)
+	by geopod-ismtpd-53 (SG) with HTTP
+	id gTNsLvU5Q7-2hs9FVhq1yg
+	Wed, 04 Nov 2026 20:03:12.634 +0000 (UTC)
+Received-SPF: pass (zohomail.com: domain of em9851.govqa.us designates 168.245.107.68 as permitted sender) client-ip=168.245.107.68; envelope-from=bounces+8387778-0734-john=whydrs.org@em9851.govqa.us; helo=o2.sgmail.govqa.us;
+Authentication-Results: mx.zohomail.com;
+	dkim=pass;
+	spf=pass (zohomail.com: domain of em9851.govqa.us designates 168.245.107.68 as permitted sender)  smtp.mailfrom=bounces+8387778-0734-john=whydrs.org@em9851.govqa.us;
+	dmarc=pass(p=none dis=none)  header.from=govqa.us
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=govqa.us;
+	h=content-transfer-encoding:content-type:date:from:mime-version:subject:
+	to:cc:content-type:date:from:subject:to;
+	s=s1; t=1793822592;
+	bh=rWZLH1for0HtZCx3YhplTauhbc9XYig6aAHZoLq0NOE=;
+	b=Ybyoa0dWYEu3Dg6YI0Bwz6j7GnotupmvKZ37Lr/m8p8IamV5FASSGugPjcaiRQQxf+xd
+	uXdnOo5Z+1ZqER1wqYixwJupfNr5kLIBCG9e4E5hxEoQRCf16zNMza4mP736PYjTlj6JBE
+	0g1n8jRaOB37EMA2pGwjvlWdTJLu3UeXME3EgOFomaVDtwT1i6x3Wk1d7nQMFXTvLX1BNH
+	HWo+/Ah+7+xKOPvc5tL707Bq/4rZeuFVDql3ZPGEPe1zSOKMbpac+KEMJjHQ901uF32O10
+	tnOhwzreCPvnKjT/swDihKOZ27xx9TyQ0fK3IbMRBx6oft9bewiYkifcxnnSn9hA==
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/html; charset=us-ascii
+Date: Wed, 04 Nov 2026 20:03:12 +0000 (UTC)
+From: NYS DFS FOIL Records Access Center <dfsny@govqa.us>
+Mime-Version: 1.0
+Message-ID: <gTNsLvU5Q7-2hs9FVhq1yg@geopod-ismtpd-53>
+Subject: New Message :: R001165-091526
+X-SG-EID: =?us-ascii?Q?u001=2ENSBKDzvTqqLbNMPLd9juCCmJFeIy+EEFR98l2xhDO8ou1dunkWhV19oJg?=
+ =?us-ascii?Q?IqRWE9J2e+v+3pXLmvITw0Jbvo7TK18qq7abe=2F4?=
+ =?us-ascii?Q?+fx6pXLJQvOlFrSiIsDzRW2JhfIgxavMEzMrwTu?=
+ =?us-ascii?Q?BlyF7wnxuGMjS1AMAfaP12VRaEZufkwYl4ymCLH?=
+ =?us-ascii?Q?i34SOKKzEtt9LiiHKnDMDwYfF5EVloQPGpt0=2F61?=
+ =?us-ascii?Q?sjflD7SIYMhOv6wvQCqjgWCCnDkq+inWZZF3zt=2F?= =?us-ascii?Q?wCi0?=
+X-SG-ID: =?us-ascii?Q?u001=2ESdBcvi+Evd=2FbQef8eZF3BpTL9BgbK5wfSJMJGMsmprAOrvJfireiuS7RI?=
+ =?us-ascii?Q?8CGQSIds7CUJbvoQTCCJ7e+TDI+zNEKfpJW3N+a?=
+ =?us-ascii?Q?BvTIaV+oBMPAoDi5WW9cPgc12U2CmbOKV8i7Kee?=
+ =?us-ascii?Q?yR0EeEADdBtys5v=2FOHYJMCDN38r9dcNLaJO+gcb?=
+ =?us-ascii?Q?MPsMqS1kyrVPz+vRRs?=
+To: "john@whydrs.org" <john@whydrs.org>
+X-Entity-ID: u001.tSsFxiT1yZJHTo9odGkD8Q==
+X-ZohoMail-DKIM: pass (identity @govqa.us)
+X-ZohoMail-Owner: <gTNsLvU5Q7-2hs9FVhq1yg@geopod-ismtpd-53>+zmo_0_bounces@em9851.govqa.us
+
+<html><body><br><br>--- Please respond above this line ---<br><br><div styl=
+e=3D"align: center; padding: 10px; border: 3px solid #808080; border-radius=
+: 5px;">
+<div><span style=3D"color: #000000;"><center><img alt=3D"Logo" width=3D"135=
+" src=3D"https://uploads.govqa.us/DFSNY/logo.jpg" /></center></span></div>
+<br />
+<div><hr />
+<strong><span style=3D"color: #000000;"><br />
+</span></strong></div>
+<div><p style=3D"line-height: normal;"><span style=3D"font-family: 'Times N=
+ew Roman';">RE: Your FOIL Request &ndash; Tracking# R001165-091526</span></=
+p><p style=3D"line-height: normal;">Dear John Wooten,</p><p style=3D"line-h=
+eight: normal;">The NYS Department of Financial Services (&ldquo;Department=
+&rdquo;) received a FOIL request from you on September 15, 2026. Your FOIL =
+request seeks the following records:</p><p style=3D"line-height: normal;"><=
+strong>"&hellip;Specifically, I request:</strong></p><p style=3D"line-heigh=
+t: normal;"><strong><span style=3D"font-family: 'Times New Roman';"> 1. DTC=
+&rsquo;s original organization certificate and any certificate of authoriza=
+tion, charter, or comparable document issued or approved in connection with=
+ its organization as a New York trust company;<br /></span></strong></p><p =
+style=3D"line-height: normal;"><strong><span style=3D"font-family: 'Times N=
+ew Roman';">2. Every amendment, restatement, supplement, or other modificat=
+ion to DTC&rsquo;s organization certificate or charter, including the curre=
+nt operative version;<br /></span></strong></p><p style=3D"line-height: nor=
+mal;"><strong><span style=3D"font-family: 'Times New Roman';">3. DTC&rsquo;=
+s original bylaws, current bylaws, and all amendments or restatements of it=
+s bylaws maintained by the Department;<br /></span></strong></p><p style=3D=
+"line-height: normal;"><strong><span style=3D"font-family: 'Times New Roman=
+';">4. Organizational meeting minutes, incorporator or organizer records, a=
+nd other records filed with or submitted to the Department in connection wi=
+th DTC&rsquo;s initial organization and authorization;<br /></span></strong=
+></p><p style=3D"line-height: normal;"><strong><span style=3D"font-family: =
+'Times New Roman';">5. Applications, petitions, approvals, orders, certific=
+ates, or other records concerning amendments to DTC&rsquo;s charter, organi=
+zation certificate, corporate powers, or organizational structure; and<br /=
+></span></strong></p><p style=3D"line-height: normal;"><strong><span style=
+=3D"font-family: 'Times New Roman';">6. Any other publicly releasable recor=
+ds maintained by DFS as part of DTC&rsquo;s charter, organization, or corpo=
+rate-governance file&hellip;&rdquo;</span></strong></p><p style=3D"line-hei=
+ght: normal;">The Department has reviewed its files and has located records=
+ responsive to Items 1-2 and 6 of your FOIL request.&nbsp; To obtain these =
+records, log in to the FOIL Records Access Center at the following link to =
+review and download these records: <a href=3D"https://u8387778.ct.sendgrid.=
+net/ls/click?upn=3Du001.VEsWrlMiJDg0mXafq1mEXauMgSTwRu-2BW5i2TImf12b762Oxem=
+9kD2Uk1oyOiB0rpML-2B63Kjt9POL-2Bp3xFIHsIRnhfrFVe0XyYm-2B1Ltzk2v0-3DaxLZ_z-2=
+F4ZN3muUlHpxm1Doypd8L8J8wwOS4H8qliBeLqrEif0W2gxW2VO1X5qkE-2BBWl9Wz5SUX-2F-2=
+FEHxGTMzQKyCJvWfO9-2FHMxG-2FlCVOP1Bq9ZH-2FMMX9m23GbjVoc04Zpx4ZXZIXtSFSuHax6=
+aeYvy89BD31R2sEf8a9b4Wnzu8jZBM-2FIsVXYksz7FX-2F2PeCkQx4ij96CfcWoBwfqlITpd9l=
+QARBT3Msifj8p2bPKoI8mSp-2FQFtlogZoFgNYQXxckSEkxfMery6sWvFvAWsjKsE2CNrTP5jUs=
+LwAt8ZuIeUgW3vc-2FlOLp1PuL3VvXdMUpvQe7bOna7YI0xm9h60NIEcW2OePi7h6Tj-2BecHb2=
+IeeZ9e2Cw-3D" target=3D"_blank" rel=3D"noopener">FOIL Records Request - R00=
+1165-091526</a></p><div>The Department also located records responsive to I=
+tems 3-5 of your FOIL request, which includes The Depository Trust Company&=
+rsquo;s By-Laws, Relocation Applications and Transmittal Letters for Multip=
+le Applications (&ldquo;Supervisory Materials&rdquo;), but these records ar=
+e exempt from disclosure pursuant to Public Officers Law &sect; 87(2)(a), w=
+hich specifically exempts from disclosure records exempted by a state or fe=
+deral statute.&nbsp; The applicable statutory provision is N.Y. Banking Law=
+ (&ldquo;Banking Law&rdquo;) &sect; 36(10), which states, in pertinent part=
+, that reports of examinations and investigations and correspondence and me=
+moranda concerning or arising out of such examinations and investigations a=
+re confidential and shall not be made public.&nbsp; The statute fosters ope=
+n communication between the Department and its regulated institutions, a ne=
+cessity for effective regulation of financial institutions, by ensuring tha=
+t records transmitted to the Department in connection with its supervision =
+of a financial institution are protected from disclosure.</div><p style=3D"=
+line-height: normal;">The Supervisory Materials here were transmitted by Th=
+e Depository Trust Company, which is licensed and supervised by the Departm=
+ent pursuant to the New York Banking Law and therefore such records constit=
+ute correspondence and reports concerning or arising out of an investigatio=
+n and are, thus, required to be kept confidential and exempt from disclosur=
+e under Banking Law &sect; 36(10).&nbsp; The expectation that records trans=
+mitted to the Department will remain confidential is essential to encouragi=
+ng candor and open communication between the Department, its regulated enti=
+ties, and the entities undergoing regulatory review that submitted the info=
+rmation contained in the Supervisory Materials.&nbsp; Release of such sensi=
+tive information contained in the Supervisory Materials may have a chilling=
+ effect on the willingness of regulated entities to share information and c=
+ooperate with supervisors to resolve issues, and thus confidentiality is cr=
+itical to the Department&rsquo;s ability to perform its regulatory mandate =
+and purpose.&nbsp; Accordingly, the exemption set forth in Public Officers =
+Law &sect; 87(2)(a) via Banking Law &sect; 36(10) shields the information c=
+ontained in the&nbsp;Supervisory Materials that was submitted by The Deposi=
+tory Trust Company.&nbsp;</p><div style=3D"line-height: normal;">Consequent=
+ly, the Department partially granted your FOIL request.&nbsp;&nbsp;</div><p=
+ style=3D"line-height: normal;"><span style=3D"font-family: 'Times New Roma=
+n';"><span style=3D"text-align: justify; font-family: 'Times New Roman';">P=
+ursuant to Public Officers Law &sect; 89(4), you may appeal this determinat=
+ion to withhold Items 3-5 of your FOIL request within 30 days by sending an=
+ email to </span><a href=3D"mailto:FOIL.Appeals@dfs.ny.gov" style=3D"text-a=
+lign: justify;">FOIL.Appeals@dfs.ny.gov</a><span style=3D"text-align: justi=
+fy;">.</span></span></p><p style=3D"text-align: justify; line-height: norma=
+l;">Best, Norma Roper Webster, <em>R</em><em>ecords Access Officer</em></p>=
+</div>
+<div><hr />
+<center><span style=3D"font-size: 10pt;">To monitor the progress or update =
+this request please log into the <a href=3D"https://u8387778.ct.sendgrid.ne=
+t/ls/click?upn=3Du001.VEsWrlMiJDg0mXafq1mEXauMgSTwRu-2BW5i2TImf12b57pa2wuND=
+o8ooNqxNDKNdYwjBh1-2F3ChSUhk2X2eCpIXQ-3D-3DgnEK_z-2F4ZN3muUlHpxm1Doypd8L8J8=
+wwOS4H8qliBeLqrEif0W2gxW2VO1X5qkE-2BBWl9Wz5SUX-2F-2FEHxGTMzQKyCJvWfO9-2FHMx=
+G-2FlCVOP1Bq9ZH-2FMMX9m23GbjVoc04Zpx4ZXZIXtSFSuHax6aeYvy89BD31R2sEf8a9b4Wnz=
+u8jZBM-2FIsVXYksz7FX-2F2PeCkQx4ij96CfcWoBwfqlITpd9lQARH2rJhNivTm3tDPe53gY2C=
+XfZ0XY6gDdJM-2FPNZDHYm1nhBdhTIk42o2sOzlHq-2BiL1275b9mnKoGYwwIRuoG3F5-2BMx6K=
+gFMaZKm-2FCYBjIrjSwBPPt1nAfj3BSLgTnUcKwmedX-2Fb4cRXrZs4YE-2FTtIDeM-3D" targ=
+et=3D"_blank">FOIL Records Access Center</a>.</span></center></div>
+<br />
+<div><center><img title=3D"GovQA logo" src=3D"https://uploads.mycusthelp.co=
+m/WEBQASUPPORT/PoweredByGovQALogo.png" alt=3D"GovQA logo" /></center></div>
+</div><img src=3D"https://u8387778.ct.sendgrid.net/wf/open?upn=3Du001.XWbx9=
+n06AgWmvIXStTlZxJT4ALM1xnRQ-2FcudSO4tXITjKeoS9cADpRKgTZwHCk9V5-2FFvzwSpcffN=
+CqmsGoA55Esy78uKpNkLEpNcfyBaIWbH3TbCg3jCOM4xxgewTDFqE8DOAhwC8OhkWvK7jsgUJPh=
+v-2FNKHQaEg-2FCuhDNfvI7UAY6KJjWPwQWxGQuZySpHgeXi-2BleOKORAwnptT-2FEn5U71H61=
+5WVipSgSZW5wNAEtodBF73YHkH9ioDIOTcwTqECe4Pw5Zpt7hbdeXiX90kYwcvaLktU9dd3fyqd=
+rN9HvxOwaLzbgpRTFQGZKKmxp0ueiQaUpllCSWrsv-2BdBZ5R9aUVKETu2uvDA8pjgBXXOpQ-3D=
+" alt=3D"" width=3D"1" height=3D"1" border=3D"0" style=3D"height:1px !impor=
+tant;width:1px !important;border-width:0 !important;margin-top:0 !important=
+;margin-bottom:0 !important;margin-right:0 !important;margin-left:0 !import=
+ant;padding-top:0 !important;padding-bottom:0 !important;padding-right:0 !i=
+mportant;padding-left:0 !important;"/></body></html>
