@@ -1,0 +1,14 @@
+# Finding Irving Pollack's 1986 short-sale study
+
+**Target:** Irving M. Pollack, *Short-Sale Regulation of NASDAQ Securities* (July 1986), a study commissioned by the National Association of Securities Dealers (NASD). The [SEC's 1999 concept release](https://www.sec.gov/rules-regulations/1999/10/short-sales) confirms the title, year, and commission in footnote 22. The [SEC's 1994 bid-test approval](https://www.govinfo.gov/content/pkg/FR-1994-07-07/html/94-16372.htm) identifies the month and describes the report in footnote 31. These are historical sources, not statements of current law.
+
+## Read the congressional record
+
+The [SEC's June 9, 1992 notice](https://archives.federalregister.gov/issue_slice/1992/6/9/24414-24424.pdf#page=2) locates the reprinted Pollack report at **printed hearing pages 270–358**, in *Short-Selling Activity in the Stock Market: The Effects on Small Companies and the Need for Regulation*. The House Commerce, Consumer, and Monetary Affairs Subcommittee held those hearings on November 28–29 and December 6, 1989. The Government Printing Office printed the hearing volume in 1991; the [Federal Depository Library shipping list](https://www.govinfo.gov/content/pkg/GOVPUB-GP3-3ba7ab17605f06bae8a4bca4820a3270/html/GOVPUB-GP3-3ba7ab17605f06bae8a4bca4820a3270.htm) gives its **SuDoc class: Y 4.G 74/7:St 6**.
+
+- [Digitized GPO hearing, search within for Pollack](https://books.google.com/books?id=TbA1AAAAIAAJ&vq=Pollack). [Printed page 270](https://books.google.com/books?id=TbA1AAAAIAAJ&pg=PA270&vq=Pollack) starts the report's reprint according to the SEC citation. Use the printed page range 270–358, not the PDF viewer's screen positions. [Printed page 260](https://books.google.com/books?id=TbA1AAAAIAAJ&pg=PA260&vq=Pollack) records the NASD's description of findings about clearing shorts. Cite hearing testimony as testimony, not as verbatim text of the report.
+- [House Report 102-414, Part 1](https://www.govinfo.gov/app/details/SERIALSET-14084_00_00-012-0414-0000/context) is a separate official 1991 report. Its printed pp. 10–11 discuss the Pollack study and the hearing record, but it is not the full study.
+
+## Locate a standalone copy
+
+The SEC's citation locates the congressional reprint; an independently cataloged digital copy of the standalone NASD edition is not verified. Ask a Federal Depository Library to locate the hearing by its SuDoc class if the online scan is inaccessible. For the separately published edition, use the exact title, author, July 1986 date and NASD as publisher when searching library catalogs or requesting interlibrary loan. Compare the title page and pagination; do not substitute the NASD's separate 1996 economic-impact study or the House's 1991 report. Record the holding catalog, access conditions and any redistribution permission before adding a copy.
